@@ -7,6 +7,13 @@ It combines **supervised learning, unsupervised learning, recommendation systems
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **Try the App Here:**
+👉 https://ecommerce-ml-recommendation-system-eviiq4rukexdffevzscm94.streamlit.app/
+
+---
+
 ## 🎯 Objectives
 
 * Predict product review scores (Regression)
