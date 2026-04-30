@@ -3,7 +3,7 @@
 ## 📌 Overview
 
 This project is an **end-to-end machine learning system** built on a real-world e-commerce dataset.
-It combines **supervised learning, unsupervised learning, and recommendation systems** into one unified pipeline.
+It combines **supervised learning, unsupervised learning, recommendation systems, and an interactive web app (Streamlit)** into one unified pipeline.
 
 ---
 
@@ -14,6 +14,7 @@ It combines **supervised learning, unsupervised learning, and recommendation sys
 * Discover hidden patterns using clustering (Unsupervised Learning)
 * Recommend similar products (Recommendation System)
 * Visualize model performance and insights
+* Provide an **interactive UI using Streamlit**
 
 ---
 
@@ -36,6 +37,7 @@ Includes:
 * Pandas, NumPy
 * Scikit-learn
 * Matplotlib
+* **Streamlit (for UI & deployment)**
 
 ---
 
@@ -49,6 +51,7 @@ Includes:
 * ✅ Recommendation system using cosine similarity
 * ✅ Model evaluation (Accuracy, Precision, Recall, F1, RMSE, R²)
 * ✅ Visualization of results
+* ✅ Interactive web app (Streamlit UI)
 * ✅ Structured output storage (`results.json`)
 
 ---
@@ -76,7 +79,8 @@ ecommerce_ml_project/
 │   ├── plots/
 │   └── results.json
 │
-├── main.py
+├── app.py              ← Streamlit App
+├── main.py             ← Core ML pipeline
 ├── requirements.txt
 └── README.md
 ```
@@ -89,6 +93,7 @@ ecommerce_ml_project/
 Data Loading → Merging → Preprocessing → Feature Engineering
 → Train/Test Split → ML Pipelines → Evaluation
 → Clustering → Recommendation → Visualization → Results Export
+→ Streamlit UI (Interactive App)
 ```
 
 ---
@@ -144,6 +149,18 @@ Data Loading → Merging → Preprocessing → Feature Engineering
 
 ---
 
+## 🌐 Streamlit Web App
+
+An interactive dashboard built using Streamlit that allows users to:
+
+* 📊 View model performance metrics
+* 📈 Explore visualizations
+* 🔮 Input values for prediction
+* 🎯 Get product recommendations
+* 📉 Analyze clustering results
+
+---
+
 ## ▶️ How to Run
 
 ### 1. Clone repository
@@ -166,10 +183,20 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 4. Run project
+---
+
+## ▶️ Run ML Pipeline
 
 ```
 python main.py
+```
+
+---
+
+## ▶️ Run Streamlit App
+
+```
+streamlit run app.py
 ```
 
 ---
@@ -186,7 +213,7 @@ python main.py
 ## ⚠️ Important Insight
 
 Initial model showed **100% accuracy due to data leakage**, which was fixed by removing target-related features.
-Final results reflect **realistic model performance**.
+Final results reflect **realistic and reliable model performance**.
 
 ---
 
@@ -195,8 +222,8 @@ Final results reflect **realistic model performance**.
 * Hyperparameter tuning (GridSearchCV)
 * Cross-validation
 * Advanced recommendation (collaborative filtering)
-* Dashboard (Streamlit)
-* Model deployment
+* Enhanced UI/UX (custom styling)
+* Cloud deployment optimization
 
 ---
 
@@ -208,4 +235,10 @@ Final results reflect **realistic model performance**.
 
 ## ⭐ Final Note
 
-This project demonstrates a **complete ML lifecycle**, from raw data to insights and recommendations, making it suitable for **portfolio, interviews, and real-world applications**.
+This project demonstrates a **complete ML lifecycle with an interactive application layer**, making it suitable for:
+
+* Portfolio projects
+* Interviews
+* Real-world ML system design
+
+---
